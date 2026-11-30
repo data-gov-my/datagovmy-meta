@@ -1,10 +1,10 @@
 {
     "link_csv": "https://storage.data.gov.my/publicsafety/drug_arrests_ethnicity.csv",
     "link_parquet": "https://storage.data.gov.my/publicsafety/drug_arrests_ethnicity.parquet",
-    "title_en": "Drug Arrests by Sex & Ethnicity",
-    "title_ms": "Tangkapan Jenayah Dadah Mengikut Jantina & Etnik",
-    "description_en": "This dataset provides information on drug-related arrests in Malaysia, categorized by sex and ethnicity. It includes annual data on various types of drug arrests, offering insights into demographic trends in drug-related offenses.",
-    "description_ms": "Dataset ini menyediakan maklumat mengenai tangkapan berkaitan dadah di Malaysia, dikategorikan mengikut jantina dan etnik. Ia merangkumi data tahunan mengenai pelbagai jenis penangkapan dadah, memberikan pandangan mengenai trend demografi dalam kesalahan berkaitan dadah.",
+    "title_en": "Drug Arrests by Sex & Ethnic Group",
+    "title_ms": "Tangkapan Jenayah Dadah Mengikut Jantina & Kumpulan Etnik",
+    "description_en": "This dataset provides information on drug-related arrests in Malaysia, categorized by sex and ethnic group. It includes annual data on various types of drug arrests, offering insights into demographic trends in drug-related offenses.",
+    "description_ms": "Dataset ini menyediakan maklumat mengenai tangkapan berkaitan dadah di Malaysia, dikategorikan mengikut jantina dan kumpulan etnik. Ia merangkumi data tahunan mengenai pelbagai jenis penangkapan dadah, memberikan pandangan mengenai trend demografi dalam kesalahan berkaitan dadah.",
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
@@ -23,8 +23,8 @@
         "PDRM",
         "KDN"
     ],
-    "methodology_en": "The dataset compiles annual records of drug-related arrests in Malaysia, categorized by sex and ethnicity. The data is collected from law enforcement agencies and reflects arrests made throughout the year. Arrest types include possession, supply, and positive urine tests for drugs. The data is aggregated to provide national-level insights into drug arrest trends.",
-    "methodology_ms": "Dataset ini menyusun rekod tahunan penangkapan berkaitan dadah di Malaysia, dikategorikan mengikut jantina dan etnik. Data dikumpulkan daripada agensi penguatkuasaan undang-undang dan mencerminkan penangkapan yang dibuat sepanjang tahun. Jenis penangkapan termasuk pemilikan, pengedaran, dan ujian air kencing positif untuk dadah. Data ini diagregatkan untuk memberikan pandangan mengenai trend penangkapan dadah di peringkat nasional.",
+    "methodology_en": "The dataset compiles annual records of drug-related arrests in Malaysia, categorized by sex and ethnic group. The data is collected from law enforcement agencies and reflects arrests made throughout the year. Arrest types include possession, supply, and positive urine tests for drugs. The data is aggregated to provide national-level insights into drug arrest trends.",
+    "methodology_ms": "Dataset ini menyusun rekod tahunan penangkapan berkaitan dadah di Malaysia, dikategorikan mengikut jantina dan kumpulan etnik. Data dikumpulkan daripada agensi penguatkuasaan undang-undang dan mencerminkan penangkapan yang dibuat sepanjang tahun. Jenis penangkapan termasuk pemilikan, pengedaran, dan ujian air kencing positif untuk dadah. Data ini diagregatkan untuk memberikan pandangan mengenai trend penangkapan dadah di peringkat nasional.",
     "caveat_en": "The dataset represents aggregated annual data and may not capture all nuances of individual cases. Rounding may cause slight discrepancies in totals. Data accuracy depends on reporting by law enforcement agencies.",
     "caveat_ms": "Dataset ini mewakili data tahunan yang diagregatkan dan mungkin tidak menangkap semua perincian kes individu. Pembulatan mungkin menyebabkan sedikit perbezaan dalam jumlah keseluruhan. Ketepatan data bergantung kepada pelaporan oleh agensi penguatkuasaan undang-undang.",
     "publication_en": "N/A",
@@ -56,10 +56,10 @@
         },
         {
             "name": "ethnicity",
-            "title_en": "Ethnicity",
-            "title_ms": "Etnik",
-            "description_en": "The ethnicity of individuals involved in drug arrests, including categories such as Malay, Chinese, Indian, non-citizens, and others.",
-            "description_ms": "Etnik individu yang terlibat dalam penangkapan dadah, termasuk kategori seperti Melayu, Cina, India, bukan warganegara, dan lain-lain."
+            "title_en": "Ethnic Group",
+            "title_ms": "Kumpulan Etnik",
+            "description_en": "The ethnic group of individuals involved in drug arrests, including categories such as Malay, Chinese, Indian, non-citizens, and others.",
+            "description_ms": "Kumpulan etnik individu yang terlibat dalam penangkapan dadah, termasuk kategori seperti Melayu, Cina, India, bukan warganegara, dan lain-lain."
         },
         {
             "name": "drug_arrests",
@@ -73,14 +73,14 @@
         "arrest_types": "Arrest Types",
         "date": "Date",
         "sex": "Sex",
-        "ethnicity": "Ethnicity",
+        "ethnicity": "Ethnic Group",
         "drug_arrests": "Drug Arrests"
     },
     "translations_ms": {
         "arrest_types": "Jenis Penangkapan",
         "date": "Tarikh",
         "sex": "Jantina",
-        "ethnicity": "Etnik",
+        "ethnicity": "Kumpulan Etnik",
         "drug_arrests": "Penangkapan Dadah"
     },
     "site_category": [
