@@ -1,6 +1,6 @@
 {
-    "title_en": "Annual Salaries & Wages by Ethnicity & Sex",
-    "title_ms": "Gaji & Upah Tahunan mengikut Etnik & Jantina",
+    "title_en": "Annual Salaries & Wages by Ethnic Group & Sex",
+    "title_ms": "Gaji & Upah Tahunan mengikut Kumpulan Etnik & Jantina",
     "title_sort": 110,
     "description_en": "Number of recipients, median and mean monthly salaries & wages of all employees, both Malaysian citizens and non-citizens, by ethnic group and sex.",
     "description_ms": "Bilangan penerima, penengah dan purata gaji & upah bulanan semua pekerja, iaitu warganegara Malaysia dan bukan warganegara, mengikut kumpulan etnik dan jantina.",
@@ -71,8 +71,8 @@
         },
         {
             "name": "ethnicity",
-            "title_en": "Ethnicity",
-            "title_ms": "Etnik",
+            "title_en": "Ethnic Group",
+            "title_ms": "Kumpulan Etnik",
             "description_en": "[Categorical] All employees, including non-citizens ('overall'), all citizens ('citizen'), Bumiputera ('bumi'), Chinese ('chinese'), Indian ('indian'), other citizens ('other'), or non-citizens ('noncitizen')",
             "description_ms": "[Kategori] Semua pekerja, termasuk bukan warganegara ('overall'), semua warganegara ('citizen'), Bumiputera ('bumi'), Cina ('chinese'), India ('indian'), warganegara lain ('other'), atau bukan warganegara ('noncitizen')"
         },
@@ -190,7 +190,7 @@
         "recipients": "Recipients",
         "wages_median": "Median Salaries & Wages",
         "wages_mean": "Mean Salaries & Wages",
-        "ethnicity": "Ethnicity",
+        "ethnicity": "Ethnic Group",
         "overall": "All Employees",
         "citizen": "All Citizens",
         "bumi": "Bumiputera",
@@ -210,7 +210,7 @@
         "recipients": "Penerima",
         "wages_median": "Penengah Gaji & Upah",
         "wages_mean": "Purata Gaji & Upah",
-        "ethnicity": "Etnik",
+        "ethnicity": "Kumpulan Etnik",
         "overall": "Semua Pekerja",
         "citizen": "Semua Warganegara",
         "bumi": "Bumiputera",
