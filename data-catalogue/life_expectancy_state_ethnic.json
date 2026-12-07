@@ -1,6 +1,6 @@
 {
-    "title_en": "Life Expectancy by State, Sex, & Ethnicity",
-    "title_ms": "Jangkaan Hayat mengikut Negeri, Jantina & Etnik",
+    "title_en": "Life Expectancy by State, Sex, & Ethnic Group",
+    "title_ms": "Jangkaan Hayat mengikut Negeri, Jantina & Kumpulan Etnik",
     "title_sort": 20,
     "description_en": "Life expectancy at birth by state, sex and ethnic group.",
     "description_ms": "Jangkaan hayat ketika lahir mengikut negeri, jantina dan kumpulan etnik.",
@@ -78,7 +78,7 @@
         },
         {
             "name": "ethnicity",
-            "title_en": "Ethnicity",
+            "title_en": "Ethnic Group",
             "title_ms": "Kumpulan Etnik",
             "description_en": "[Categorical] One of all persons, including non-citizens ('overall'), all citizens ('citizen'), Bumiputera ('bumi'), Malay ('bumi_malay'), other Bumiputera ('bumi_other'), Chinese ('chinese'), Indian ('indian'), or non-citizens ('noncitizen')",
             "description_ms": "[Kategori] Salah satu daripada semua penduduk, termasuk bukan warganegara ('overall'), semua warganegara ('citizen'), Bumiputera ('bumi'), Melayu ('bumi_malay'), Bumiputera lain ('bumi_other'), Cina ('chinese'), India ('indian'), atau bukan warganegara ('noncitizen')"
@@ -133,7 +133,7 @@
         "date": "Year",
         "state": "State",
         "sex": "Sex",
-        "ethnicity": "Ethnicity",
+        "ethnicity": "Ethnic Group",
         "life_expectancy": "Life Expectancy",
         "both": "Both Sexes",
         "male": "Male",
