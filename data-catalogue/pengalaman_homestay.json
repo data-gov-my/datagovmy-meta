@@ -1,0 +1,110 @@
+{
+    "link_csv": "https://storage.data.gov.my/tourism/program_pengalaman_homestay.csv",
+    "link_parquet": "https://storage.data.gov.my/tourism/program_pengalaman_homestay.parquet",
+    "link_preview": "https://storage.data.gov.my/tourism/program_pengalaman_homestay.parquet",
+    "title_en": "Malaysia Homestay Experience Programme",
+    "title_ms": "Program Pengalaman Homestay Malaysia",
+    "description_en": "The Malaysia Homestay Experience Programme (PPHM) is a community-based tourism initiative spearheaded by the Ministry of Tourism, Arts and Culture, designed to allow visitors to experience the lifestyle and warm hospitality of rural communities.\n\nThe data presented shows the monthly number of domestic and international tourists participating in the PPHM, along with the total revenue generated, broken down by state.",
+    "description_ms": "Program Pengalaman Homestay Malaysia (PPHM) ialah inisiatif pelancongan berasaskan komuniti yang diterajui oleh Kementerian Pelancongan, Seni dan Budaya untuk membolehkan pelawat mengalami cara hidup dan layanan mesra masyarakat luar bandar.\n\nData yang dipaparkan adalah bilangan bulanan pelancong domestik dan asing yang menyertai PPHM, berserta jumlah pendapatan mengikut negeri. ",
+    "title_sort": 1,
+    "exclude_openapi": false,
+    "manual_trigger": "",
+    "data_as_of": "2026-12-01 09:30:00.000 +08:00",
+    "frequency": "YEARLY",
+    "geography": [
+        "NATIONAL",
+        "STATE"
+    ],
+    "demography": [
+        "NATIONALITY"
+    ],
+    "dataset_begin": "2023",
+    "dataset_end": 2026,
+    "data_source": [
+        "MOTAC"
+    ],
+    "methodology_en": "Records report the number of domestic and foreign tourists and total programme revenue for each state and reporting month. The date identifies the month using its first day. Monthly values may be summed to produce annual figures, subject to the availability of all months. ",
+    "methodology_ms": "Rekod melaporkan bilangan pelancong domestik dan asing serta jumlah pendapatan program bagi setiap negeri dan bulan pelaporan. Tarikh menunjukkan bulan berkenaan menggunakan hari pertamanya. Nilai bulanan boleh dijumlahkan untuk menghasilkan angka tahunan, tertakluk pada ketersediaan data bagi semua bulan. ",
+    "caveat_en": "Although the supplied frequency is labelled yearly, the sample records are dated by month; users should verify the frequency of the full dataset before analysis. Revenue units and the precise scope of revenue are not specified in the supplied information. Domestic and foreign are visitor categories, not individual nationalities.",
+    "caveat_ms": "Walaupun kekerapan yang diberikan dilabel sebagai tahunan, rekod contoh bertarikh mengikut bulan; pengguna perlu mengesahkan kekerapan set data penuh sebelum membuat analisis. Unit pendapatan dan skop tepat pendapatan tidak dinyatakan dalam maklumat yang diberikan. Domestik dan asing ialah kategori pelancong, bukan kewarganegaraan individu.",
+    "publication_en": "N/A",
+    "publication_ms": "N/A",
+    "related_datasets": [],
+    "last_updated": "2026-12-07 09:20:04.181 +08:00",
+    "next_update": "2027-12-31 00:01:00.000 +08:00",
+    "fields": [
+        {
+            "name": "tarikh",
+            "title_en": "Date",
+            "title_ms": "Tarikh",
+            "description_en": "Reporting month in YYYY-MM-DD format, with the day set to 01.",
+            "description_ms": "Bulan pelaporan dalam format YYYY-MM-DD, dengan hari ditetapkan kepada 01."
+        },
+        {
+            "name": "negeri",
+            "title_en": "State",
+            "title_ms": "Negeri",
+            "description_en": "State or federal territory associated with the reported programme activity.",
+            "description_ms": "Negeri atau wilayah persekutuan yang berkaitan dengan aktiviti program yang dilaporkan."
+        },
+        {
+            "name": "pelancong domestik",
+            "title_en": "Domestic Tourists",
+            "title_ms": "Pelancong Domestik",
+            "description_en": "Number of domestic tourists recorded for the reporting month and state.",
+            "description_ms": "Bilangan pelancong domestik yang direkodkan bagi bulan pelaporan dan negeri berkenaan."
+        },
+        {
+            "name": "pelancong asing",
+            "title_en": "Foreign Tourists",
+            "title_ms": "Pelancong Asing",
+            "description_en": "Number of foreign tourists recorded for the reporting month and state.",
+            "description_ms": "Bilangan pelancong asing yang direkodkan bagi bulan pelaporan dan negeri berkenaan."
+        },
+        {
+            "name": "jumlah pendapatan",
+            "title_en": "Total Revenue",
+            "title_ms": "Jumlah Pendapatan",
+            "description_en": "Total revenue reported for the programme in the reporting month and state.",
+            "description_ms": "Jumlah pendapatan program yang dilaporkan bagi bulan pelaporan dan negeri berkenaan."
+        }
+    ],
+    "translations_en": {
+        "tarikh": "Date",
+        "negeri": "State",
+        "pelancong domestik": "Domestic Tourists",
+        "pelancong asing": "Foreign Tourists",
+        "jumlah pendapatan": "Total Revenue"
+    },
+    "translations_ms": {
+        "tarikh": "Tarikh",
+        "negeri": "Negeri",
+        "pelancong domestik": "Pelancong Domestik",
+        "pelancong asing": "Pelancong Asing",
+        "jumlah pendapatan": "Jumlah Pendapatan"
+    },
+    "site_category": [
+        {
+            "site": "datagovmy",
+            "category_en": "Statistical Indicators",
+            "category_ms": "Indikator Statistik",
+            "category_sort": 100,
+            "subcategory_en": "Economic Indicators",
+            "subcategory_ms": "Penunjuk Ekonomi",
+            "subcategory_sort": 20
+        }
+    ],
+    "dataviz": [
+        {
+            "dataviz_id": "table",
+            "title_en": "Table",
+            "title_ms": "Jadual",
+            "chart_type": "TABLE",
+            "config": {
+                "precision": 0,
+                "filter_columns": [],
+                "freeze_columns": []
+            }
+        }
+    ]
+}
