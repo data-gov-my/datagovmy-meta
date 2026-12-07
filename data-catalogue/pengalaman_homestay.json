@@ -21,7 +21,7 @@
     "dataset_begin": "2023",
     "dataset_end": 2026,
     "data_source": [
-        "JDN"
+        "MOTAC"
     ],
     "methodology_en": "Records report the number of domestic and foreign tourists and total programme revenue for each state and reporting month. The date identifies the month using its first day. Monthly values may be summed to produce annual figures, subject to the availability of all months. ",
     "methodology_ms": "Rekod melaporkan bilangan pelancong domestik dan asing serta jumlah pendapatan program bagi setiap negeri dan bulan pelaporan. Tarikh menunjukkan bulan berkenaan menggunakan hari pertamanya. Nilai bulanan boleh dijumlahkan untuk menghasilkan angka tahunan, tertakluk pada ketersediaan data bagi semua bulan. ",
