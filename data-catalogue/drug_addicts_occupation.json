@@ -1,10 +1,10 @@
 {
     "link_csv": "https://storage.data.gov.my/publicsafety/drug_addicts_occupation.csv",
     "link_parquet": "https://storage.data.gov.my/publicsafety/drug_addicts_occupation.parquet",
-    "title_en": "Drug Addicts by State & Occupation",
-    "title_ms": "Penagih Dadah mengikut Negeri & Pekerjaan",
-    "description_en": "This dataset managed by the National Anti-Drugs Agency (NADA) in collaboration with the Department of Statistics Malaysia (DOSM), provides annual statistics on drug addiction in Malaysia. It presents data at both the national and state levels, offering insights into trends and demographic breakdowns of drug addiction by occupation. This information is crucial for understanding the impact of drug addiction across different occupational sectors and aids in policy-making and intervention strategies.",
-    "description_ms": "Dataset ini diuruskan oleh Agensi Anti Dadah Kebangsaan (AADK) dengan kerjasama Jabatan Perangkaan Malaysia (DOSM), menyediakan statistik tahunan mengenai ketagihan dadah di Malaysia. Ia memaparkan data di peringkat nasional dan negeri, memberikan pandangan tentang trend dan pecahan demografi ketagihan dadah mengikut pekerjaan. Maklumat ini penting untuk memahami impak ketagihan dadah di pelbagai sektor pekerjaan dan membantu dalam pembuatan dasar dan strategi intervensi.",
+    "title_en": "Drug and Substance Addicts and Abusers by Occupational Category",
+    "title_ms": "Penagih dan Penyalah Guna Dadah dan Bahan Mengikut Kategori Pekerjaan",
+    "description_en": "This dataset provides annual statistics on the number of drug and substance addicts and abusers in Malaysia, broken down by state and occupational category. It offers an overview of the distribution of drug and substance addicts and abusers based on their occupational category.",
+    "description_ms": "Set data ini menyediakan statistik tahunan mengenai bilangan penagih dan penyalah guna dadah dan bahan di Malaysia, yang dipecahkan mengikut negeri dan kategori pekerjaan. Set data ini memberikan gambaran tentang taburan penagih dan penyalah guna dadah dan bahan berdasarkan kategori pekerjaan.",
     "title_sort": 13,
     "exclude_openapi": false,
     "manual_trigger": "",
@@ -21,56 +21,56 @@
         "AADK",
         "KDN"
     ],
-    "methodology_en": "The data is collected and compiled annually by the National Anti-Drugs Agency (NADA) and the Department of Statistics Malaysia (DOSM). It includes information on the number of drug addicts categorized by their occupation, covering both national and state levels. The dataset is updated yearly to reflect current trends and demographic shifts in drug addiction across different occupational groups.",
-    "methodology_ms": "Data dikumpul dan disusun setiap tahun oleh Agensi Anti Dadah Kebangsaan (AADK) dan Jabatan Perangkaan Malaysia (DOSM). Ia merangkumi maklumat mengenai bilangan penagih dadah yang dikategorikan mengikut pekerjaan mereka, meliputi peringkat nasional dan negeri. Dataset ini dikemas kini setiap tahun untuk mencerminkan trend semasa dan perubahan demografi dalam ketagihan dadah di pelbagai kumpulan pekerjaan.",
-    "caveat_en": "The dataset may contain missing values for certain occupations or states due to data collection limitations. Additionally, the occupation categories are not exhaustive and may not cover all possible job roles. Users should exercise caution when interpreting trends or making comparisons across different regions or years.",
-    "caveat_ms": "Dataset ini mungkin mengandungi nilai yang hilang untuk pekerjaan atau negeri tertentu disebabkan oleh batasan pengumpulan data. Selain itu, kategori pekerjaan tidak menyeluruh dan mungkin tidak merangkumi semua peranan kerja yang mungkin. Pengguna harus berhati-hati ketika mentafsirkan trend atau membuat perbandingan merentasi pelbagai wilayah atau tahun.",
+    "methodology_en": "Data is collected annually from national and state-level reports on drug and substance addiction and abuse. The data is categorized by occupation, enabling an analysis of the distribution of individuals who use or abuse drugs and substances based on their employment. This dataset encompasses information from all states and Federal Territories in Malaysia.",
+    "methodology_ms": "Data dikumpulkan setiap tahun daripada laporan peringkat kebangsaan dan negeri mengenai penagihan dan penyalahgunaan dadah dan bahan. Data dikategorikan mengikut kategori pekerjaan bagi membolehkan analisis taburan penagih dan penyalah guna dadah dan bahan berdasarkan pekerjaan. Set data ini merangkumi data dari semua negeri dan Wilayah Persekutuan di Malaysia.",
+    "caveat_en": "This dataset may not account for unreported cases of drug and substance addiction and abuse. Data interpretation should take into consideration the occupational categories used in the source records. If a total category is present, it encompasses all occupational categories and should not be added again to the other occupational categories.",
+    "caveat_ms": "Set data ini mungkin tidak mengambil kira kes penagihan dan penyalahgunaan dadah dan bahan yang tidak dilaporkan. Tafsiran data hendaklah mengambil kira kategori pekerjaan yang digunakan dalam rekod sumber. Sekiranya terdapat kategori jumlah keseluruhan (jumlah), kategori tersebut merangkumi semua kategori pekerjaan dan tidak seharusnya dijumlahkan sekali lagi dengan kategori pekerjaan yang lain.",
     "publication_en": "N/A",
     "publication_ms": "N/A",
     "related_datasets": [],
-    "last_updated": "2026-10-08 07:58",
-    "next_update": "2027-10-31 16:00",
+    "last_updated": "2026-11-05 17:00",
+    "next_update": "N/A",
     "fields": [
         {
             "name": "date",
             "title_en": "Date",
             "title_ms": "Tarikh",
-            "description_en": "The year of the data, in YYYY-MM-DD format, where YYYY-01-01 represents the full year.",
-            "description_ms": "Tahun data, dalam format YYYY-MM-DD, di mana YYYY-01-01 mewakili tahun penuh."
+            "description_en": "The year of the data, in YYYY-MM-DD format, where YYYY-12-31 represents the full year.",
+            "description_ms": "Tahun data, dalam format YYYY-MM-DD, di mana YYYY-12-31 mewakili tahun penuh."
         },
         {
             "name": "state",
             "title_en": "State",
             "title_ms": "Negeri",
-            "description_en": "The state where the addicts were recorded, or 'Malaysia' for the national total. Includes all states and federal territories.",
-            "description_ms": "Negeri di mana penagih direkodkan, atau 'Malaysia' bagi jumlah kebangsaan. Merangkumi semua negeri dan wilayah persekutuan."
+            "description_en": "The state where addicts and substance abusers are recorded, or 'Malaysia' for the national total. Includes all states and Federal Territories.",
+            "description_ms": "Negeri di mana penagih dan penyalah guna direkodkan, atau 'Malaysia' bagi jumlah kebangsaan. Merangkumi semua negeri dan Wilayah Persekutuan."
         },
         {
             "name": "jobs",
             "title_en": "Occupation",
             "title_ms": "Pekerjaan",
-            "description_en": "The occupation category of the addicts, including whether they are unemployed, with 'total' covering all categories. The categories changed over time: up to 2020, jobs are broken down by sector (e.g. 'binaan', 'perkilangan'); from 2021, by employment type (e.g. 'swasta', 'kerajaan', 'bekerja_sendiri').",
-            "description_ms": "Kategori pekerjaan penagih, termasuk sama ada mereka menganggur, dengan 'total' merangkumi semua kategori. Kategori berubah mengikut masa: sehingga 2020, pekerjaan dipecahkan mengikut sektor (cth. 'binaan', 'perkilangan'); mulai 2021, mengikut jenis pekerjaan (cth. 'swasta', 'kerajaan', 'bekerja_sendiri')."
+            "description_en": "The occupation categories of addicts and substance abusers, including their employment status, with 'TOTAL' covering all categories. The categories are defined as follows: Unemployed: individuals who have not yet secured employment but are available for and actively seeking work; Private Sector: individuals employed in transportation, manufacturing, management, services, agriculture and fisheries, technical work, construction, clerical work and entertainment; Self-Employed: individuals who manage or operate their own employment or business; No Occupation: individuals who are unable to work, homemakers and those whose employment information is unavailable; and Miscellaneous/Part-Time: individuals engaged in various types of occupations or multiple jobs within the same period.",
+            "description_ms": "Kategori pekerjaan penagih dan penyalah guna, termasuk sama ada mereka menganggur, dengan 'JUMLAH' merangkumi semua kategori. Kategori pekerjaan dipecahkan kepada Penganggur: mereka yang masih belum mendapat pekerjaan lagi tetapi bersedia dan aktif mencari kerja, Swasta: pengangkutan, perkilangan, pengurusan, perkhidmatan, pertanian & perikanan, teknikal, binaan, perkeranian dan hiburan, Bekerja sendiri: mengurus pekerjaan sendiri, Tiada pekerjaan: orang yang tidak berupaya bekerja, suri rumah dan tiada maklumat pakerjaan dan Rencam/Sambilan: pelbagai /bermacam-macam /berjenis-jenis pekerjaan yang dilakukan dalam satu waktu yang sama."
         },
         {
             "name": "addicts",
-            "title_en": "Number of Addicts",
-            "title_ms": "Bilangan Penagih",
-            "description_en": "The number of drug addicts recorded for the given year, state and category.",
-            "description_ms": "Bilangan penagih dadah yang direkodkan bagi tahun, negeri dan kategori yang berkenaan."
+            "title_en": "Number",
+            "title_ms": "Bilangan",
+            "description_en": "The number of drug or substance addicts and abusers recorded for the relevant year, state, and category.",
+            "description_ms": "Bilangan penagih dan penyalah guna dadah atau bahan yang direkodkan bagi tahun, negeri dan kategori yang berkenaan."
         }
     ],
     "translations_en": {
         "date": "Date",
         "state": "State",
         "jobs": "Occupation",
-        "addicts": "Number of Addicts"
+        "addicts": "Number of Addicts and Abusers"
     },
     "translations_ms": {
         "date": "Tarikh",
         "state": "Negeri",
         "jobs": "Pekerjaan",
-        "addicts": "Bilangan Penagih"
+        "addicts": "Bilangan Penagih dan Penyalah Guna"
     },
     "site_category": [
         {
