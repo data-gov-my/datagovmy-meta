@@ -1,20 +1,20 @@
 {
-    "data_last_updated": "2026-11-10 18:00",
-    "data_next_update": "2026-12-10 18:00",
+    "data_last_updated": "2026-12-10 00:10",
+    "data_next_update": "2027-01-10 00:10",
     "sites": [
         "datagovmy"
     ],
-    "manual_trigger": "2026-11-23 06:43:20.928506",
+    "manual_trigger": "2026-12-10 00:08:34.783581",
     "explorer_name": "car_popularity",
     "route": "/dashboard/car-popularity,/ms-MY/dashboard/car-popularity",
     "tables": {
         "CarPopularityTimeseriesModel": {
-            "data_as_of": "2026-10-31 23:59",
+            "data_as_of": "2026-11-30 23:59",
             "source": "https://storage.data.gov.my/dashboards/car_popularity_timeseries_model.parquet",
             "update": "REBUILD"
         },
         "CarPopularityTimeseriesMaker": {
-            "data_as_of": "2026-10-31 23:59",
+            "data_as_of": "2026-11-30 23:59",
             "source": "https://storage.data.gov.my/dashboards/car_popularity_timeseries_maker.parquet",
             "update": "REBUILD"
         }
