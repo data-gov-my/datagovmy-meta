@@ -4,7 +4,7 @@
     "description_en": "Weekly retail prices of RON95 petrol, RON97 petrol, and diesel in Malaysia.",
     "description_ms": "Harga runcit mingguan bagi petrol RON95, petrol RON97 dan diesel di Malaysia.",
     "exclude_openapi": false,
-    "manual_trigger": "2026-12-03 00:37:12.085335",
+    "manual_trigger": "2026-12-09 17:11:50.041807",
     "data_as_of": "2026-12-03 00:01",
     "last_updated": "2026-12-02 23:59",
     "next_update": "2026-12-09 23:59",
