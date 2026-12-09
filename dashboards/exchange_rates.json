@@ -1,12 +1,12 @@
 {
     "dashboard_name": "exchange_rates",
-    "data_last_updated": "2026-12-09 12:30",
+    "data_last_updated": "2026-12-09 16:17",
     "data_next_update": "2026-12-10 12:45",
     "route": "/dashboard/exchange-rates,/ms-MY/dashboard/exchange-rates",
     "sites": [
         "opendosm"
     ],
-    "manual_trigger": "2026-12-09 12:30:18.102620",
+    "manual_trigger": "2026-12-09 16:17:22.236087",
     "required_params": [],
     "optional_params": [],
     "charts": {
