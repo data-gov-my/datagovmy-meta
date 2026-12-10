@@ -1,0 +1,82 @@
+{
+    "link_csv": "https://storage.data.gov.my/welfare/epf_dividend.csv",
+    "link_parquet": "https://storage.data.gov.my/welfare/epf_dividend.parquet",
+    "link_preview": "https://storage.data.gov.my/welfare/epf_dividend.parquet",
+    "title_en": "TEST",
+    "title_ms": "TEST",
+    "description_en": "TEST",
+    "description_ms": "TESTTest",
+    "title_sort": 1,
+    "exclude_openapi": false,
+    "manual_trigger": "",
+    "data_as_of": "2026-12-10 11:02:00.000 +08:00",
+    "frequency": "DAILY",
+    "geography": [
+        "STATE"
+    ],
+    "demography": [],
+    "dataset_begin": 2026,
+    "dataset_end": 2026,
+    "data_source": [
+        "AADK",
+        "AUDIT"
+    ],
+    "methodology_en": "TEST",
+    "methodology_ms": "TEST",
+    "caveat_en": "TEST",
+    "caveat_ms": "TEST",
+    "publication_en": "TEST",
+    "publication_ms": "TEST",
+    "related_datasets": [],
+    "last_updated": "2026-12-10 10:58:57.040 +08:00",
+    "next_update": "-",
+    "fields": [
+        {
+            "name": "date",
+            "title_en": "TEST",
+            "title_ms": "TEST",
+            "description_en": "TEST",
+            "description_ms": "TEST"
+        },
+        {
+            "name": "conventional",
+            "title_en": "TEST",
+            "title_ms": "TEST",
+            "description_en": "TEST",
+            "description_ms": "TEST"
+        },
+        {
+            "name": "shariah",
+            "title_en": "TEST",
+            "title_ms": "TEST",
+            "description_en": "TEST",
+            "description_ms": "TEST"
+        }
+    ],
+    "translations_en": {},
+    "translations_ms": {},
+    "site_category": [
+        {
+            "site": "datagovmy",
+            "category_en": "Demography",
+            "category_ms": "Demografi",
+            "category_sort": 1,
+            "subcategory_en": "Population",
+            "subcategory_ms": "Penduduk",
+            "subcategory_sort": 1
+        }
+    ],
+    "dataviz": [
+        {
+            "dataviz_id": "table",
+            "title_en": "Table",
+            "title_ms": "Jadual",
+            "chart_type": "TABLE",
+            "config": {
+                "precision": 0,
+                "filter_columns": [],
+                "freeze_columns": []
+            }
+        }
+    ]
+}
