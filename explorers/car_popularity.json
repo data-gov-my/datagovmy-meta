@@ -1,10 +1,10 @@
 {
     "data_last_updated": "2026-12-10 00:10",
-    "data_next_update": "2027-01-10 00:10",
+    "data_next_update": "2027-01-10 18:00",
     "sites": [
         "datagovmy"
     ],
-    "manual_trigger": "2026-12-10 00:22:09.234708",
+    "manual_trigger": "2026-12-10 09:57:26.672315",
     "explorer_name": "car_popularity",
     "route": "/dashboard/car-popularity,/ms-MY/dashboard/car-popularity",
     "tables": {
