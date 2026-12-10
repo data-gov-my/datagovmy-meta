@@ -1,0 +1,84 @@
+{
+    "link_csv": "https://storage.data.gov.my/oil/minyakisirong_sawitmentah.csv",
+    "link_parquet": "https://storage.data.gov.my/oil/minyakisirong_sawitmentah.parquet",
+    "link_preview": "https://storage.data.gov.my/oil/minyakisirong_sawitmentah.parquet",
+    "title_en": "Oil Extraction Rate For Crude Palm Kernel Oil",
+    "title_ms": "Kadar Pengeluaran Minyak Bagi Minyak Isirong Sawit Mentah",
+    "description_en": "Average extraction rate (in percent (%)) for crude palm kernel oil",
+    "description_ms": "Purata kadar (dalam peratus (%)) pengeluaran minyak bagi minyak isirong sawit mentah",
+    "title_sort": 1,
+    "exclude_openapi": false,
+    "manual_trigger": "",
+    "data_as_of": "2026-09-01 10:11:00.000 +08:00",
+    "frequency": "MONTHLY",
+    "geography": [
+        "NATIONAL",
+        "STATE"
+    ],
+    "demography": [
+        "NATIONALITY"
+    ],
+    "dataset_begin": "2025",
+    "dataset_end": 2026,
+    "data_source": [
+        "JDN"
+    ],
+    "methodology_en": "The data is compiled by the Malaysian Palm Oil Board (MPOB) based on monthly crude palm kernel oil extraction rate statistics reported by the oil palm industry.\n\nThe extraction rate is expressed as a percentage and presented by state and reporting month. The data is used to monitor and assess the performance and efficiency of crude palm kernel oil production in Malaysia.",
+    "methodology_ms": "Data ini disusun oleh Lembaga Minyak Sawit Malaysia (MPOB) berdasarkan statistik kadar perahan minyak isirung sawit mentah bulanan yang dilaporkan oleh industri kelapa sawit.\n\nKadar perahan tersebut dinyatakan sebagai peratusan dan dipersembahkan mengikut negeri serta bulan pelaporan. Data ini digunakan untuk memantau dan menilai prestasi serta kecekapan pengeluaran minyak isirung sawit mentah di Malaysia.",
+    "caveat_en": "1. The data is presented as a monthly average extraction rate in percentage (%) and should not be interpreted as the actual extraction rate of an individual palm kernel crushing plant.\n\n2. The data is subject to updates or revisions by MPOB. Users are advised to refer to the latest published statistics for the most recent figures.\n\n3. The extraction rate is an indicator of processing performance and should not be interpreted as a measure of total crude palm kernel oil production.",
+    "caveat_ms": "1. Data ini dibentangkan sebagai kadar perahan purata bulanan dalam bentuk peratusan (%) dan tidak seharusnya ditafsirkan sebagai kadar perahan sebenar bagi sesebuah kilang penghancur isi sawit.\n\n2. Data ini tertakluk kepada kemas kini atau semakan oleh MPOB. Pengguna dinasihatkan untuk merujuk kepada statistik terkini yang diterbitkan bagi mendapatkan angka yang paling baharu.\n\n3. Kadar perahan merupakan petunjuk kepada prestasi pemprosesan dan tidak seharusnya ditafsirkan sebagai ukuran bagi jumlah pengeluaran minyak isi sawit mentah.",
+    "publication_en": "Malaysian Oil Palm Statistics – Malaysian Palm Oil Board (MPOB).",
+    "publication_ms": "Statistik Kelapa Sawit Malaysia – Lembaga Minyak Sawit Malaysia (MPOB).",
+    "related_datasets": [],
+    "last_updated": "2026-12-10 09:54:46.523 +08:00",
+    "next_update": "2027-01-10 10:30:00.000 +08:00",
+    "fields": [
+        {
+            "name": "tarikh",
+            "title_en": "tarikh",
+            "title_ms": "tarikh",
+            "description_en": "Tarikh dalam format YYYY-MM-DD, dengan nilai DD ditetapkan sebagai 01 bagi data bulanan",
+            "description_ms": "Tarikh dalam format YYYY-MM-DD, dengan nilai DD ditetapkan sebagai 01 bagi data bulanan"
+        },
+        {
+            "name": "negeri",
+            "title_en": "negeri",
+            "title_ms": "negeri",
+            "description_en": "Hanya direkodkan bagi negeri-negeri tertentu sahaja",
+            "description_ms": "Hanya direkodkan bagi negeri-negeri tertentu sahaja"
+        },
+        {
+            "name": "nilai purata\r",
+            "title_en": "nilai",
+            "title_ms": "nilai",
+            "description_en": "kadar nilai adalah dalam bentuk %",
+            "description_ms": "kadar nilai adalah dalam bentuk %"
+        }
+    ],
+    "translations_en": {},
+    "translations_ms": {},
+    "site_category": [
+        {
+            "site": "datagovmy",
+            "category_en": "Economic Sectors",
+            "category_ms": "Sektor Ekonomi",
+            "category_sort": 90,
+            "subcategory_en": "External Trade",
+            "subcategory_ms": "Perdagangan Luar",
+            "subcategory_sort": 40
+        }
+    ],
+    "dataviz": [
+        {
+            "dataviz_id": "table",
+            "title_en": "Table",
+            "title_ms": "Jadual",
+            "chart_type": "TABLE",
+            "config": {
+                "precision": 0,
+                "filter_columns": [],
+                "freeze_columns": []
+            }
+        }
+    ]
+}
