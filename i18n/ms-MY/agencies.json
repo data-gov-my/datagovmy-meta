@@ -156,6 +156,10 @@
             "full": "Kementerian Pengangkutan",
             "abbr": "MoT"
         },
+        "motac": {
+            "full": "Kementerian Pelancongan, Seni dan Budaya",
+            "abbr": "MOTAC"
+        },
         "mynic": {
             "full": "MYNIC Berhad",
             "abbr": "MYNIC"
