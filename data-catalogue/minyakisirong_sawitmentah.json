@@ -9,7 +9,7 @@
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
-    "data_as_of": "2026",
+    "data_as_of": "2026-31-07",
     "frequency": "MONTHLY",
     "geography": [
         "NATIONAL",
@@ -21,7 +21,8 @@
     "dataset_begin": "2025",
     "dataset_end": 2026,
     "data_source": [
-        "MPOB"
+        "MPOB",
+        "KPK"
     ],
     "methodology_en": "The data is compiled by the Malaysian Palm Oil Board (MPOB) based on monthly crude palm kernel oil extraction rate statistics reported by the oil palm industry.\n\nThe extraction rate is expressed as a percentage and presented by state and reporting month. The data is used to monitor and assess the performance and efficiency of crude palm kernel oil production in Malaysia.",
     "methodology_ms": "Data ini disusun oleh Lembaga Minyak Sawit Malaysia (MPOB) berdasarkan statistik kadar perahan minyak isirung sawit mentah bulanan yang dilaporkan oleh industri kelapa sawit.\n\nKadar perahan tersebut dinyatakan sebagai peratusan dan dipersembahkan mengikut negeri serta bulan pelaporan. Data ini digunakan untuk memantau dan menilai prestasi serta kecekapan pengeluaran minyak isirung sawit mentah di Malaysia.",
