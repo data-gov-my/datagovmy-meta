@@ -259,6 +259,10 @@
         "mosti": {
                     "full": "Ministry of Science, Technology and Innovation",
                     "abbr": "MOSTI"
+        },
+                "motac": {
+                    "full": "Ministry Of Tourism, Arts & Culture",
+                    "abbr": "MOTAC"
         }
     }
 }

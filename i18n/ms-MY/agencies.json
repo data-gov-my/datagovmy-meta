@@ -259,6 +259,10 @@
       "mosti": {
           "full": "Kementerian Sains, Teknologi dan Inovasi",
           "abbr": "MOSTI"
+        },
+         "motac": {
+          "full": "Kementerian Pelancongan, Seni dan Budaya",
+          "abbr": "MOTAC"
         }
     }
 }
