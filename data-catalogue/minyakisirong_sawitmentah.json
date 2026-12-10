@@ -9,7 +9,7 @@
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
-    "data_as_of": "31 Jul 2026, 23:59",
+    "data_as_of": "2026-07-31 23:59",
     "frequency": "MONTHLY",
     "geography": [
         "NATIONAL",
