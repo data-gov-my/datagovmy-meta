@@ -108,6 +108,10 @@
             "full": "Kementerian Perdagangan Dalam Negeri",
             "abbr": "KPDN"
         },
+        "kpk": {
+            "full": "Kementerian Perladangan dan Komoditi",
+            "abbr": "KPK"
+        },
         "kpkt": {
             "full": "Kementerian Perumahan dan Kerajaan Tempatan",
             "abbr": "KPKT"
@@ -155,6 +159,14 @@
         "mot": {
             "full": "Kementerian Pengangkutan",
             "abbr": "MoT"
+        },
+        "motac": {
+            "full": "Kementerian Pelancongan, Seni dan Budaya",
+            "abbr": "MOTAC"
+        },
+        "mpob": {
+            "full": "Lembaga Minyak Sawit Malaysia",
+            "abbr": "MPOB"
         },
         "mynic": {
             "full": "MYNIC Berhad",
@@ -233,8 +245,8 @@
             "abbr": "SPR"
         },
         "ssm": {
-          "full": "Suruhanjaya Syarikat Malaysia",
-          "abbr": "SSM"
+            "full": "Suruhanjaya Syarikat Malaysia",
+            "abbr": "SSM"
         },
         "st": {
             "full": "Suruhanjaya Tenaga",
@@ -249,12 +261,12 @@
             "abbr": "TNB"
         },
         "unhcr": {
-          "full": "Pesuruhjaya Tinggi Bangsa-Bangsa Bersatu untuk Pelarian",
-          "abbr": "UNHCR"
+            "full": "Pesuruhjaya Tinggi Bangsa-Bangsa Bersatu untuk Pelarian",
+            "abbr": "UNHCR"
         },
         "mosti": {
-          "full": "Kementerian Sains, Teknologi dan Inovasi",
-          "abbr": "MOSTI"
+            "full": "Kementerian Sains, Teknologi dan Inovasi",
+            "abbr": "MOSTI"
         }
     }
 }
