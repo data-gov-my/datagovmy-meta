@@ -62,7 +62,7 @@
             "description_ms": "Bilangan pelancong asing yang direkodkan bagi bulan pelaporan dan negeri berkenaan."
         },
         {
-            "name": "jumlah pendapatan",
+            "name": "jumlah pendapatan (RM)",
             "title_en": "Total Revenue",
             "title_ms": "Jumlah Pendapatan",
             "description_en": "Total revenue reported for the programme in the reporting month and state.",
