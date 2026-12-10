@@ -9,7 +9,7 @@
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
-    "data_as_of": "2026-09-01 10:11:00.000 +08:00",
+    "data_as_of": "2026",
     "frequency": "MONTHLY",
     "geography": [
         "NATIONAL",
@@ -21,7 +21,7 @@
     "dataset_begin": "2025",
     "dataset_end": 2026,
     "data_source": [
-        "JDN"
+        "MPOB"
     ],
     "methodology_en": "The data is compiled by the Malaysian Palm Oil Board (MPOB) based on monthly crude palm kernel oil extraction rate statistics reported by the oil palm industry.\n\nThe extraction rate is expressed as a percentage and presented by state and reporting month. The data is used to monitor and assess the performance and efficiency of crude palm kernel oil production in Malaysia.",
     "methodology_ms": "Data ini disusun oleh Lembaga Minyak Sawit Malaysia (MPOB) berdasarkan statistik kadar perahan minyak isirung sawit mentah bulanan yang dilaporkan oleh industri kelapa sawit.\n\nKadar perahan tersebut dinyatakan sebagai peratusan dan dipersembahkan mengikut negeri serta bulan pelaporan. Data ini digunakan untuk memantau dan menilai prestasi serta kecekapan pengeluaran minyak isirung sawit mentah di Malaysia.",
@@ -30,28 +30,28 @@
     "publication_en": "Malaysian Oil Palm Statistics – Malaysian Palm Oil Board (MPOB).",
     "publication_ms": "Statistik Kelapa Sawit Malaysia – Lembaga Minyak Sawit Malaysia (MPOB).",
     "related_datasets": [],
-    "last_updated": "2026-12-10 09:54:46.523 +08:00",
-    "next_update": "2027-01-10 10:30:00.000 +08:00",
+    "last_updated": "2026-12-10",
+    "next_update": "2027-01-10",
     "fields": [
         {
             "name": "tarikh",
             "title_en": "tarikh",
             "title_ms": "tarikh",
-            "description_en": "Tarikh dalam format YYYY-MM-DD, dengan nilai DD ditetapkan sebagai 01 bagi data bulanan",
+            "description_en": "Date in YYYY-MM-DD format, with the DD value set to 01 for monthly data",
             "description_ms": "Tarikh dalam format YYYY-MM-DD, dengan nilai DD ditetapkan sebagai 01 bagi data bulanan"
         },
         {
             "name": "negeri",
-            "title_en": "negeri",
+            "title_en": "state",
             "title_ms": "negeri",
-            "description_en": "Hanya direkodkan bagi negeri-negeri tertentu sahaja",
+            "description_en": "Recorded only for certain states",
             "description_ms": "Hanya direkodkan bagi negeri-negeri tertentu sahaja"
         },
         {
             "name": "nilai purata\r",
-            "title_en": "nilai",
+            "title_en": "value",
             "title_ms": "nilai",
-            "description_en": "kadar nilai adalah dalam bentuk %",
+            "description_en": "The value is expressed as a percentage (%)",
             "description_ms": "kadar nilai adalah dalam bentuk %"
         }
     ],
@@ -75,7 +75,7 @@
             "title_ms": "Jadual",
             "chart_type": "TABLE",
             "config": {
-                "precision": 0,
+                "precision": 2,
                 "filter_columns": [],
                 "freeze_columns": []
             }
