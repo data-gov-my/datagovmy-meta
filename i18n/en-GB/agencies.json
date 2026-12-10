@@ -91,7 +91,7 @@
         "kd": {
             "full": "Ministry of Digital",
             "abbr": "MOD"
-        },  
+        },
         "kdn": {
             "full": "Ministry of Home Affairs",
             "abbr": "KDN"
@@ -99,6 +99,10 @@
         "kpdn": {
             "full": "Ministry of Domestic Trade",
             "abbr": "KPDN"
+        },
+        "kpk": {
+            "full": "Ministry of Plantation and Commodities",
+            "abbr": "KPK"
         },
         "kpkt": {
             "full": "Ministry of Housing & Local Government",
@@ -155,6 +159,10 @@
         "mot": {
             "full": "Ministry of Transport",
             "abbr": "MOT"
+        },
+        "mpob": {
+            "full": "Malaysian Palm Oil Board",
+            "abbr": "MPOB"
         },
         "mynic": {
             "full": "Malaysian Network Information Centre Berhad",
@@ -253,8 +261,12 @@
             "abbr": "UNHCR"
         },
         "mosti": {
-                    "full": "Ministry of Science, Technology and Innovation",
-                    "abbr": "MOSTI"
+            "full": "Ministry of Science, Technology and Innovation",
+            "abbr": "MOSTI"
+        },
+        "motac": {
+            "full": "Ministry of Tourism, Arts and Culture",
+            "abbr": "MOTAC"
         }
     }
 }
