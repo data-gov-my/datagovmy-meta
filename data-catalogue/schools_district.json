@@ -7,7 +7,7 @@
     "exclude_openapi": false,
     "manual_trigger": "1",
     "data_as_of": "2025",
-    "last_updated": "2026-10-11 12:00",
+    "last_updated": "2026-12-16 12:00",
     "next_update": "2027-12-31 18:00",
     "methodology_en": "This dataset is tabulated from school-level administrative records maintained by the Ministry of Education Malaysia via the Education Management Information System (EMIS). Counts of higher education institutions are tabulated from administrative records maintained by the Ministry of Education Malaysia.",
     "methodology_ms": "Dataset ini disusun daripada rekod pentadbiran peringkat sekolah yang dikawalselia oleh Kementerian Pendidikan Malaysia melalui Sistem Pengurusan Maklumat Pendidikan (EMIS). Bilangan institusi pengajian tinggi disusun daripada rekod pentadbiran yang dikawalselia oleh Kementerian Pendidikan Malaysia.",
@@ -54,8 +54,8 @@
             "name": "date",
             "title_en": "Date",
             "title_ms": "Tarikh",
-            "description_en": "[Date] Date in YYYY-MM-DD format, with MM-DD set to 01-01 as the data is at annual frequency",
-            "description_ms": "[Tarikh] Tarikh dalam format YYYY-MM-DD, dengan MM-DD ditetapkan sebagai 01-01 kerana data pada frekuensi tahunan"
+            "description_en": "[Date] Date in YYYY-MM-DD format, with MM-DD set to 01-01 as the data is at annual frequency; counts are as at 30 June of the reference year (e.g. 2025-01-01 is the number of institutions as at 30 June 2025)",
+            "description_ms": "[Tarikh] Tarikh dalam format YYYY-MM-DD, dengan MM-DD ditetapkan sebagai 01-01 kerana data pada frekuensi tahunan; bilangan adalah pada 30 Jun tahun rujukan (cth. 2025-01-01 ialah bilangan institusi pada 30 Jun 2025)"
         },
         {
             "name": "state",
