@@ -2,8 +2,8 @@
     "title_en": "List of Datasets on data.gov.my",
     "title_ms": "Senarai Set Data di data.gov.my",
     "title_sort": 1,
-    "description_en": "List of datasets published via the data catalogue",
-    "description_ms": "Senarai set data yang diterbitkan di katalog data",
+    "description_en": "List of datasets published via the data catalogue, including datasets that have since been retired",
+    "description_ms": "Senarai set data yang diterbitkan di katalog data, termasuk set data yang telah ditamatkan",
     "exclude_openapi": false,
     "manual_trigger": "",
     "data_as_of": "2026-12-07 23:59",
@@ -15,8 +15,8 @@
     "caveat_ms": "—",
     "publication_en": "The list of datasets here is fully consistent with the site's [data catalogue](https://data.gov.my/data-catalogue/).",
     "publication_ms": "Senarai set data di sini adalah selaras dengan [katalog data](https://data.gov.my/ms-MY/data-catalogue/).",
-    "link_parquet": "https://storage.data.gov.my/metrics/dataset_list.parquet",
-    "link_csv": "https://storage.data.gov.my/metrics/dataset_list.csv",
+    "link_parquet": "https://storage.data.gov.my/metrics/dataset_list_staging.parquet",
+    "link_csv": "https://storage.data.gov.my/metrics/dataset_list_staging.csv",
     "frequency": "MONTHLY",
     "geography": [],
     "demography": [],
@@ -51,6 +51,13 @@
             "title_ms": "Tarikh Dicipta",
             "description_en": "[Date] Date the dataset was created, in YYYY-MM-DD format",
             "description_ms": "[Tarikh] Tarikh set data dicipta, dalam format YYYY-MM-DD"
+        },
+        {
+            "name": "date_retired",
+            "title_en": "Date Retired",
+            "title_ms": "Tarikh Ditamatkan",
+            "description_en": "[Date] Date the dataset was retired from the data catalogue, in YYYY-MM-DD format; blank if the dataset is still live",
+            "description_ms": "[Tarikh] Tarikh set data ditamatkan daripada katalog data, dalam format YYYY-MM-DD; kosong jika set data masih aktif"
         },
         {
             "name": "title_en",
@@ -135,6 +142,27 @@
             "title_ms": "Tahun Terakhir",
             "description_en": "[Integer] Most recent year covered by the dataset",
             "description_ms": "[Integer] Tahun terkini yang terkandung dalam set data"
+        },
+        {
+            "name": "retired_reason",
+            "title_en": "Reason Retired",
+            "title_ms": "Sebab Ditamatkan",
+            "description_en": "[String] Why the dataset was retired: 'consolidation' (merged with other datasets into one), 'replacement' (superseded by a new dataset) or 'retraction' (withdrawn); blank if the dataset is still live",
+            "description_ms": "[String] Sebab set data ditamatkan: 'consolidation' (digabungkan bersama set data lain), 'replacement' (digantikan oleh set data baharu) atau 'retraction' (ditarik balik); kosong jika set data masih aktif"
+        },
+        {
+            "name": "retired_note_en",
+            "title_en": "Retirement Note (English)",
+            "title_ms": "Nota Penamatan (Inggeris)",
+            "description_en": "[String] Explanation of the retirement in English, naming the dataset that replaced it where there is one",
+            "description_ms": "[String] Penjelasan penamatan dalam Bahasa Inggeris, termasuk set data penggantinya jika ada"
+        },
+        {
+            "name": "retired_note_bm",
+            "title_en": "Retirement Note (Malay)",
+            "title_ms": "Nota Penamatan (Melayu)",
+            "description_en": "[String] Explanation of the retirement in Malay, naming the dataset that replaced it where there is one",
+            "description_ms": "[String] Penjelasan penamatan dalam Bahasa Melayu, termasuk set data penggantinya jika ada"
         }
     ],
     "dataviz": [
@@ -155,6 +183,8 @@
     "translations_en": {
         "date": "Date",
         "id": "ID",
+        "date_created": "Date Created",
+        "date_retired": "Date Retired",
         "title_en": "Title (EN)",
         "category_en": "Category (EN)",
         "subcategory_en": "Subcategory (EN)",
@@ -166,11 +196,16 @@
         "geography": "Geography",
         "demography": "Demography",
         "dataset_begin": "First Year",
-        "dataset_end": "Last Year"
+        "dataset_end": "Last Year",
+        "retired_reason": "Reason Retired",
+        "retired_note_en": "Retirement Note (EN)",
+        "retired_note_bm": "Retirement Note (BM)"
     },
     "translations_ms": {
         "date": "Tarikh",
         "id": "ID",
+        "date_created": "Tarikh Dicipta",
+        "date_retired": "Tarikh Ditamatkan",
         "title_en": "Tajuk (BI)",
         "category_en": "Kategori (BI)",
         "subcategory_en": "Subkategori (BI)",
@@ -182,7 +217,10 @@
         "geography": "Geografi",
         "demography": "Demografi",
         "dataset_begin": "Tahun Pertama",
-        "dataset_end": "Tahun Terakhir"
+        "dataset_end": "Tahun Terakhir",
+        "retired_reason": "Sebab Ditamatkan",
+        "retired_note_en": "Nota Penamatan (BI)",
+        "retired_note_bm": "Nota Penamatan (BM)"
     },
     "related_datasets": []
 }
