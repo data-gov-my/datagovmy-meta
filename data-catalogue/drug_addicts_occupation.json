@@ -7,7 +7,7 @@
     "description_ms": "Set data ini menyediakan statistik tahunan mengenai bilangan penagih dan penyalah guna dadah dan bahan di Malaysia, yang dipecahkan mengikut negeri dan kategori pekerjaan. Set data ini memberikan gambaran tentang taburan penagih dan penyalah guna dadah dan bahan berdasarkan kategori pekerjaan.",
     "title_sort": 13,
     "exclude_openapi": false,
-    "manual_trigger": "",
+    "manual_trigger": "2026-12-21 15:17:18.792300",
     "data_as_of": "2025",
     "frequency": "YEARLY",
     "geography": [
