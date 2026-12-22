@@ -1,6 +1,6 @@
 {
     "dashboard_name": "consumer_price_index",
-    "data_last_updated": "2026-12-18 12:20",
+    "data_last_updated": "2026-12-22 09:44",
     "data_next_update": "2027-01-19 13:00",
     "route": "/dashboard/consumer-prices,/ms-MY/dashboard/consumer-prices",
     "sites": [
