@@ -21,7 +21,7 @@
     "dataset_begin": 2026,
     "dataset_end": 2026,
     "data_source": [
-        "JDN"
+        "PSUK_N9"
     ],
     "methodology_en": "The dataset is produced through the collection and compilation of information on accommodation facilities in the Negeri Sembilan. The information includes facility names, addresses, star ratings, year of establishment, travel distance and duration, geographical coordinates, capacity, and facilities for persons with disabilities (OKU). The data is compiled from information provided by the respective accommodation facilities or relevant authorities and organised into a structured dataset for reference and public access.",
     "methodology_ms": "Set data ini dihasilkan melalui pengumpulan dan penyusunan maklumat mengenai kemudahan penginapan di Negeri Sembilan. Maklumat tersebut merangkumi nama kemudahan, alamat, penarafan bintang, tahun penubuhan, jarak dan tempoh perjalanan, koordinat geografi, kapasiti, serta kemudahan bagi orang kurang upaya (OKU). Data ini dihimpunkan daripada maklumat yang diberikan oleh pihak penginapan berkenaan atau pihak berkuasa yang berkaitan, dan disusun menjadi satu set data berstruktur untuk tujuan rujukan serta akses orang awam.",
@@ -139,7 +139,7 @@
             "description_ms": "Jumlah bilik yang terdapat di penginapan"
         },
         {
-            "name": "Status Mesra Oku\r",
+            "name": "Status Mesra Oku",
             "title_en": "status mesra OKU",
             "title_ms": "status mesra OKU",
             "description_en": "Status mesra orang kurang upaya (OKU)",

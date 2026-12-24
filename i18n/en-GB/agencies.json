@@ -91,7 +91,7 @@
         "kd": {
             "full": "Ministry of Digital",
             "abbr": "MOD"
-        },  
+        },
         "kdn": {
             "full": "Ministry of Home Affairs",
             "abbr": "KDN"
@@ -269,12 +269,12 @@
             "abbr": "UNHCR"
         },
         "mosti": {
-                    "full": "Ministry of Science, Technology and Innovation",
-                    "abbr": "MOSTI"
+            "full": "Ministry of Science, Technology and Innovation",
+            "abbr": "MOSTI"
         },
-                "motac": {
-                    "full": "Ministry Of Tourism, Arts & Culture",
-                    "abbr": "MOTAC"
+        "motac": {
+            "full": "Ministry Of Tourism, Arts & Culture",
+            "abbr": "MOTAC"
         }
     }
 }
