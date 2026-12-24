@@ -1,0 +1,175 @@
+{
+    "link_csv": "https://storage.data.gov.my/tourism/senarai_fasiliti_penginapan.csv",
+    "link_parquet": "https://storage.data.gov.my/tourism/senarai_fasiliti_penginapan.parquet",
+    "link_preview": "https://storage.data.gov.my/tourism/senarai_fasiliti_penginapan.parquet",
+    "title_en": "List of Accommodation Facilities",
+    "title_ms": "Senarai Fasiliti Penginapan",
+    "description_en": "This dataset contains information regarding accommodation facilities in Negeri Sembilan, intended to serve as a reference to help users identify locations, categories, capacities, and available amenities.",
+    "description_ms": "Dataset ini mengandungi maklumat berkaitan fasiliti penginapan yang terdapat di Negeri Sembilan bagi tujuan menyediakan maklumat rujukan mengenai fasiliti penginapan bagi memudahkan pengguna mengenal pasti lokasi, kategori, kapasiti dan kemudahan yang disediakan.",
+    "title_sort": 1,
+    "exclude_openapi": false,
+    "manual_trigger": "",
+    "data_as_of": "2026-12-01 12:00:00.000 +08:00",
+    "frequency": "YEARLY",
+    "geography": [
+        "STATE",
+        "DISTRICT"
+    ],
+    "demography": [
+        "NATIONALITY"
+    ],
+    "dataset_begin": 2026,
+    "dataset_end": 2026,
+    "data_source": [
+        "JDN"
+    ],
+    "methodology_en": "The dataset is produced through the collection and compilation of information on accommodation facilities in the Negeri Sembilan. The information includes facility names, addresses, star ratings, year of establishment, travel distance and duration, geographical coordinates, capacity, and facilities for persons with disabilities (OKU). The data is compiled from information provided by the respective accommodation facilities or relevant authorities and organised into a structured dataset for reference and public access.",
+    "methodology_ms": "Set data ini dihasilkan melalui pengumpulan dan penyusunan maklumat mengenai kemudahan penginapan di Negeri Sembilan. Maklumat tersebut merangkumi nama kemudahan, alamat, penarafan bintang, tahun penubuhan, jarak dan tempoh perjalanan, koordinat geografi, kapasiti, serta kemudahan bagi orang kurang upaya (OKU). Data ini dihimpunkan daripada maklumat yang diberikan oleh pihak penginapan berkenaan atau pihak berkuasa yang berkaitan, dan disusun menjadi satu set data berstruktur untuk tujuan rujukan serta akses orang awam.",
+    "caveat_en": "1. Data Accuracy: The accuracy of the information depends on the data provided by the respective accommodation facilities or relevant authorities.\n\n2. Data Currency: The information may not reflect the latest changes in facility details, addresses, star ratings, capacity or available amenities.\n\n3. Data Completeness: Some fields may contain missing or incomplete information, such as the year of establishment or OKU-friendly facility status.\n\n4. Geographical Information: Latitude and longitude coordinates are provided for location reference. Users are advised to verify the exact location before making travel arrangements.\n\n5. Travel Distance and Duration: The stated travel distance and estimated duration may vary depending on traffic conditions, routes and transportation methods.\n\n6. OKU Facilities: The OKU-friendly status should be verified directly with the respective accommodation facility, as the availability and suitability of accessibility features may vary.",
+    "caveat_ms": "1. Ketepatan Data: Ketepatan maklumat bergantung kepada data yang diberikan oleh kemudahan penginapan berkenaan atau pihak berkuasa yang berkaitan.\n\n2. Kemaskini Data: Maklumat mungkin tidak mencerminkan perubahan terkini dari segi perincian kemudahan, alamat, penarafan bintang, kapasiti, atau kemudahan yang disediakan.\n\n3. Kelengkapan Data: Sesetengah medan mungkin mengandungi maklumat yang tiada atau tidak lengkap, seperti tahun penubuhan atau status kemudahan mesra OKU.\n\n4. Maklumat Geografi: Koordinat latitud dan longitud disediakan sebagai rujukan lokasi. Pengguna dinasihatkan untuk mengesahkan lokasi sebenar sebelum membuat perancangan perjalanan.\n\n5. Jarak dan Tempoh Perjalanan: Jarak perjalanan dan anggaran tempoh yang dinyatakan mungkin berbeza bergantung kepada keadaan trafik, laluan, dan kaedah pengangkutan.\n\n6. Kemudahan OKU: Status mesra OKU harus disahkan secara terus dengan kemudahan penginapan berkenaan, memandangkan ketersediaan dan kesesuaian ciri-ciri aksesibiliti mungkin berbeza-beza.",
+    "publication_en": "N/A",
+    "publication_ms": "N/A",
+    "related_datasets": [],
+    "last_updated": "2026-12-24 09:43:32.076 +08:00",
+    "next_update": "-",
+    "fields": [
+        {
+            "name": "Nama Fasiliti",
+            "title_en": "nama fasiliti penginapan",
+            "title_ms": "nama fasiliti penginapan",
+            "description_en": "Nama fasiliti penginapan",
+            "description_ms": "Nama fasiliti penginapan"
+        },
+        {
+            "name": "Alamat 1",
+            "title_en": "alamat 1",
+            "title_ms": "alamat 1",
+            "description_en": "Alamat 1 penginapan",
+            "description_ms": "Alamat 1 penginapan"
+        },
+        {
+            "name": "Alamat 2",
+            "title_en": "alamat 2",
+            "title_ms": "alamat 2",
+            "description_en": "Alamat 2 penginapan",
+            "description_ms": "Alamat 2 penginapan"
+        },
+        {
+            "name": "Poskod",
+            "title_en": "poskod",
+            "title_ms": "poskod",
+            "description_en": "Poskod",
+            "description_ms": "Poskod"
+        },
+        {
+            "name": "Bandar",
+            "title_en": "bandar",
+            "title_ms": "bandar",
+            "description_en": "Bandar",
+            "description_ms": "Bandar"
+        },
+        {
+            "name": "Daerah",
+            "title_en": "daerah",
+            "title_ms": "daerah",
+            "description_en": "Daerah",
+            "description_ms": "Daerah"
+        },
+        {
+            "name": "Taraf",
+            "title_en": "taraf",
+            "title_ms": "taraf",
+            "description_en": "Taraf",
+            "description_ms": "Taraf"
+        },
+        {
+            "name": "Tahun Mula Operasi",
+            "title_en": "tahun mula operasi",
+            "title_ms": "tahun mula operasi",
+            "description_en": "Tahun mula operasi",
+            "description_ms": "Tahun mula operasi"
+        },
+        {
+            "name": "Jumlah Jarak (Km) Daripada Seremban",
+            "title_en": "Jumlah Jarak (KM) Daripada Seremban",
+            "title_ms": "Jumlah Jarak (KM) Daripada Seremban",
+            "description_en": "Jumlah jarak dalam ukuran KM daripada Seremban",
+            "description_ms": "Jumlah jarak dalam ukuran KM daripada Seremban"
+        },
+        {
+            "name": "Tempoh Masa Perjalanan Daripada Seremban",
+            "title_en": "Tempoh Masa Perjalanan Daripada Seremban",
+            "title_ms": "Tempoh Masa Perjalanan Daripada Seremban",
+            "description_en": "Tempoh masa perjalanan yang diambil daripada Seremban",
+            "description_ms": "Tempoh masa perjalanan yang diambil daripada Seremban"
+        },
+        {
+            "name": "Jumlah Jarak (Km) Daripada Kuala Lumpur",
+            "title_en": "Jumlah Jarak (KM) Daripada Kuala Lumpur",
+            "title_ms": "Jumlah Jarak (KM) Daripada Kuala Lumpur",
+            "description_en": "Jumlah jarak dalam ukuran KM daripada Kuala Lumpur",
+            "description_ms": "Jumlah jarak dalam ukuran KM daripada Kuala Lumpur"
+        },
+        {
+            "name": "Tempoh Masa Perjalanan Daripada Kuala Lumpur",
+            "title_en": "Tempoh masa perjalanan daripada Kuala Lumpur",
+            "title_ms": "Tempoh Masa Perjalanan Daripada Kuala Lumpur",
+            "description_en": "Tempoh masa perjalanan daripada Kuala Lumpur",
+            "description_ms": "Tempoh masa perjalanan daripada Kuala Lumpur"
+        },
+        {
+            "name": "Latitude",
+            "title_en": "latitude",
+            "title_ms": "latitude",
+            "description_en": "Latitude",
+            "description_ms": "Latitude"
+        },
+        {
+            "name": "Longitude",
+            "title_en": "longitude",
+            "title_ms": "longitude",
+            "description_en": "Longitude",
+            "description_ms": "Longitude"
+        },
+        {
+            "name": "Kapasiti (Jumlah Bilik)",
+            "title_en": "kapasiti bilik",
+            "title_ms": "kapasiti bilik",
+            "description_en": "Jumlah bilik yang terdapat di penginapan",
+            "description_ms": "Jumlah bilik yang terdapat di penginapan"
+        },
+        {
+            "name": "Status Mesra Oku\r",
+            "title_en": "status mesra OKU",
+            "title_ms": "status mesra OKU",
+            "description_en": "Status mesra orang kurang upaya (OKU)",
+            "description_ms": "Status mesra orang kurang upaya (OKU)"
+        }
+    ],
+    "translations_en": {},
+    "translations_ms": {},
+    "site_category": [
+        {
+            "site": "datagovmy",
+            "category_en": "Economic Sectors",
+            "category_ms": "Sektor Ekonomi",
+            "category_sort": 90,
+            "subcategory_en": "Services",
+            "subcategory_ms": "Perkhidmatan",
+            "subcategory_sort": 10
+        }
+    ],
+    "dataviz": [
+        {
+            "dataviz_id": "table",
+            "title_en": "Table",
+            "title_ms": "Jadual",
+            "chart_type": "TABLE",
+            "config": {
+                "precision": 0,
+                "filter_columns": [],
+                "freeze_columns": []
+            }
+        }
+    ]
+}
