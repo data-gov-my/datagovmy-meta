@@ -108,6 +108,10 @@
             "full": "Kementerian Perdagangan Dalam Negeri",
             "abbr": "KPDN"
         },
+        "kpk": {
+            "full": "Kementerian Perladangan dan Komoditi",
+            "abbr": "KPK"
+        },
         "kpkt": {
             "full": "Kementerian Perumahan dan Kerajaan Tempatan",
             "abbr": "KPKT"
@@ -159,6 +163,10 @@
         "motac": {
             "full": "Kementerian Pelancongan, Seni dan Budaya",
             "abbr": "MOTAC"
+        },
+        "mpob": {
+            "full": "Lembaga Minyak Sawit Malaysia",
+            "abbr": "MPOB"
         },
         "mynic": {
             "full": "MYNIC Berhad",
@@ -223,6 +231,10 @@
         "prasarana": {
             "full": "Prasarana Malaysia Berhad",
             "abbr": "Prasarana"
+        },
+        "psuk_n9": {
+            "full": "Pejabat Setiausaha Kerajaan Negeri Sembilan",
+            "abbr": "PSUK N9"
         },
         "sesb": {
             "full": "Sabah Electricity Sdn. Bhd.",

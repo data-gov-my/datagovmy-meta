@@ -1,0 +1,81 @@
+{
+    "link_csv": "https://storage.data.gov.my/water/water_nos_wtp.csv",
+    "link_parquet": "https://storage.data.gov.my/water/water_nos_wtp.parquet",
+    "link_preview": "https://storage.data.gov.my/water/water_nos_wtp.parquet",
+    "title_en": "Number of Water Treatment Plants (WTPs) by State",
+    "title_ms": "Bilangan Loji Rawatan Air (LRA) Mengikut Negeri",
+    "description_en": "This dataset contains annual statistical information on the number of water treatment plants (WTPs) by state in Peninsular Malaysia and the Federal Territory of Labuan, based on statistics published in the *Water and Sewerage Fact Book: Peninsular Malaysia & F.T. Labuan* by SPAN.",
+    "description_ms": "Dataset ini mengandungi maklumat statistik tahunan mengenai bilangan loji rawatan air (LRA) mengikut negeri di Semenanjung Malaysia dan Wilayah Persekutuan Labuan berdasarkan statistik yang diterbitkan melalui Water and Sewerage Fact Book Peninsular Malaysia & F.T. Labuan, SPAN.",
+    "title_sort": 1,
+    "exclude_openapi": false,
+    "manual_trigger": "",
+    "data_as_of": "2025-12-31 23:59",
+    "last_updated": "2026-01-01 12:00",
+    "next_update": "2027-01-01 12:00",
+    "frequency": "YEARLY",
+    "geography": [
+        "NATIONAL"
+    ],
+    "demography": [],
+    "dataset_begin": 2007,
+    "dataset_end": 2025,
+    "data_source": [
+        "PETRA"
+    ],
+    "methodology_en": "Annual Report",
+    "methodology_ms": "Laporan Tahunan",
+    "caveat_en": "",
+    "caveat_ms": "",
+    "publication_en": "",
+    "publication_ms": "",
+    "related_datasets": [],
+    "fields": [
+        {
+            "name": "date",
+            "title_en": "Date",
+            "title_ms": "Tarikh",
+            "description_en": "Date",
+            "description_ms": "Tarikh"
+        },
+        {
+            "name": "State",
+            "title_en": "State",
+            "title_ms": "Negeri",
+            "description_en": "States in Peninsular Malaysia and the Federal Territory of Labuan",
+            "description_ms": "Negeri di Semenanjung Malaysia dan Wilayah Persekutuan Labuan"
+        },
+        {
+            "name": "Number of Water Treatment Plant (Nos)",
+            "title_en": "Number of Water Treatment Plant (Nos)",
+            "title_ms": "Bilangan Loji Rawatan Air (Unit)",
+            "description_en": "Number of Water Treatment Plant (Nos)",
+            "description_ms": "Bilangan Loji Rawatan Air (Unit)"
+        }
+    ],
+    "translations_en": {},
+    "translations_ms": {},
+    "site_category": [
+        {
+            "site": "datagovmy",
+            "category_en": "Environment",
+            "category_ms": "Alam Sekitar",
+            "category_sort": 6,
+            "subcategory_en": "Water",
+            "subcategory_ms": "Air",
+            "subcategory_sort": 4
+        }
+    ],
+    "dataviz": [
+        {
+            "dataviz_id": "table",
+            "title_en": "Table",
+            "title_ms": "Jadual",
+            "chart_type": "TABLE",
+            "config": {
+                "precision": 0,
+                "filter_columns": [],
+                "freeze_columns": []
+            }
+        }
+    ]
+}
