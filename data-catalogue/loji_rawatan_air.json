@@ -8,7 +8,7 @@
     "description_ms": "Dataset ini mengandungi maklumat statistik tahunan mengenai bilangan loji rawatan air (LRA) mengikut negeri di Semenanjung Malaysia dan Wilayah Persekutuan Labuan berdasarkan statistik yang diterbitkan melalui Water and Sewerage Fact Book Peninsular Malaysia & F.T. Labuan, SPAN.",
     "title_sort": 1,
     "exclude_openapi": false,
-    "manual_trigger": "",
+    "manual_trigger": "1",
     "data_as_of": "2025-12-31 23:59",
     "last_updated": "2026-01-01 12:00",
     "next_update": "2027-01-01 12:00",
