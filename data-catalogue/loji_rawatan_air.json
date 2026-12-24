@@ -9,7 +9,7 @@
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
-    "data_as_of": "2025-12-31 23:59",
+    "data_as_of": "2025",
     "last_updated": "2026-01-01 12:00",
     "next_update": "2027-01-01 12:00",
     "frequency": "YEARLY",
