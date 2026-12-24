@@ -35,119 +35,153 @@
     "fields": [
         {
             "name": "Nama Fasiliti",
-            "title_en": "nama fasiliti penginapan",
-            "title_ms": "nama fasiliti penginapan",
-            "description_en": "Nama fasiliti penginapan",
+            "title_en": "Facility Name",
+            "title_ms": "Nama Fasiliti",
+            "description_en": "Name of the accommodation facility",
             "description_ms": "Nama fasiliti penginapan"
         },
         {
             "name": "Alamat 1",
-            "title_en": "alamat 1",
-            "title_ms": "alamat 1",
-            "description_en": "Alamat 1 penginapan",
-            "description_ms": "Alamat 1 penginapan"
+            "title_en": "Address 1",
+            "title_ms": "Alamat 1",
+            "description_en": "First line of the facility's address",
+            "description_ms": "Baris pertama alamat fasiliti penginapan"
         },
         {
             "name": "Alamat 2",
-            "title_en": "alamat 2",
-            "title_ms": "alamat 2",
-            "description_en": "Alamat 2 penginapan",
-            "description_ms": "Alamat 2 penginapan"
+            "title_en": "Address 2",
+            "title_ms": "Alamat 2",
+            "description_en": "Second line of the facility's address",
+            "description_ms": "Baris kedua alamat fasiliti penginapan"
         },
         {
             "name": "Poskod",
-            "title_en": "poskod",
-            "title_ms": "poskod",
-            "description_en": "Poskod",
-            "description_ms": "Poskod"
+            "title_en": "Postcode",
+            "title_ms": "Poskod",
+            "description_en": "Postcode of the facility",
+            "description_ms": "Poskod fasiliti penginapan"
         },
         {
             "name": "Bandar",
-            "title_en": "bandar",
-            "title_ms": "bandar",
-            "description_en": "Bandar",
-            "description_ms": "Bandar"
+            "title_en": "Town",
+            "title_ms": "Bandar",
+            "description_en": "Town where the facility is located",
+            "description_ms": "Bandar lokasi fasiliti penginapan"
         },
         {
             "name": "Daerah",
-            "title_en": "daerah",
-            "title_ms": "daerah",
-            "description_en": "Daerah",
-            "description_ms": "Daerah"
+            "title_en": "District",
+            "title_ms": "Daerah",
+            "description_en": "District where the facility is located",
+            "description_ms": "Daerah lokasi fasiliti penginapan"
         },
         {
             "name": "Taraf",
-            "title_en": "taraf",
-            "title_ms": "taraf",
-            "description_en": "Taraf",
-            "description_ms": "Taraf"
+            "title_en": "Rating",
+            "title_ms": "Taraf",
+            "description_en": "Star rating or category of the facility",
+            "description_ms": "Taraf bintang atau kategori fasiliti penginapan"
         },
         {
             "name": "Tahun Mula Operasi",
-            "title_en": "tahun mula operasi",
-            "title_ms": "tahun mula operasi",
-            "description_en": "Tahun mula operasi",
-            "description_ms": "Tahun mula operasi"
+            "title_en": "Year Operations Began",
+            "title_ms": "Tahun Mula Operasi",
+            "description_en": "Year the facility began operating",
+            "description_ms": "Tahun fasiliti penginapan mula beroperasi"
         },
         {
             "name": "Jumlah Jarak (Km) Daripada Seremban",
-            "title_en": "Jumlah Jarak (KM) Daripada Seremban",
-            "title_ms": "Jumlah Jarak (KM) Daripada Seremban",
-            "description_en": "Jumlah jarak dalam ukuran KM daripada Seremban",
-            "description_ms": "Jumlah jarak dalam ukuran KM daripada Seremban"
+            "title_en": "Distance from Seremban (km)",
+            "title_ms": "Jumlah Jarak (km) dari Seremban",
+            "description_en": "Travel distance from Seremban, in kilometres",
+            "description_ms": "Jumlah jarak perjalanan dari Seremban, dalam kilometer"
         },
         {
             "name": "Tempoh Masa Perjalanan Daripada Seremban",
-            "title_en": "Tempoh Masa Perjalanan Daripada Seremban",
-            "title_ms": "Tempoh Masa Perjalanan Daripada Seremban",
-            "description_en": "Tempoh masa perjalanan yang diambil daripada Seremban",
-            "description_ms": "Tempoh masa perjalanan yang diambil daripada Seremban"
+            "title_en": "Travel Time from Seremban",
+            "title_ms": "Tempoh Masa Perjalanan dari Seremban",
+            "description_en": "Estimated travel time from Seremban",
+            "description_ms": "Anggaran tempoh masa perjalanan dari Seremban"
         },
         {
             "name": "Jumlah Jarak (Km) Daripada Kuala Lumpur",
-            "title_en": "Jumlah Jarak (KM) Daripada Kuala Lumpur",
-            "title_ms": "Jumlah Jarak (KM) Daripada Kuala Lumpur",
-            "description_en": "Jumlah jarak dalam ukuran KM daripada Kuala Lumpur",
-            "description_ms": "Jumlah jarak dalam ukuran KM daripada Kuala Lumpur"
+            "title_en": "Distance from Kuala Lumpur (km)",
+            "title_ms": "Jumlah Jarak (km) dari Kuala Lumpur",
+            "description_en": "Travel distance from Kuala Lumpur, in kilometres",
+            "description_ms": "Jumlah jarak perjalanan dari Kuala Lumpur, dalam kilometer"
         },
         {
             "name": "Tempoh Masa Perjalanan Daripada Kuala Lumpur",
-            "title_en": "Tempoh masa perjalanan daripada Kuala Lumpur",
-            "title_ms": "Tempoh Masa Perjalanan Daripada Kuala Lumpur",
-            "description_en": "Tempoh masa perjalanan daripada Kuala Lumpur",
-            "description_ms": "Tempoh masa perjalanan daripada Kuala Lumpur"
+            "title_en": "Travel Time from Kuala Lumpur",
+            "title_ms": "Tempoh Masa Perjalanan dari Kuala Lumpur",
+            "description_en": "Estimated travel time from Kuala Lumpur",
+            "description_ms": "Anggaran tempoh masa perjalanan dari Kuala Lumpur"
         },
         {
             "name": "Latitude",
-            "title_en": "latitude",
-            "title_ms": "latitude",
-            "description_en": "Latitude",
-            "description_ms": "Latitude"
+            "title_en": "Latitude",
+            "title_ms": "Latitud",
+            "description_en": "Latitude coordinate of the facility",
+            "description_ms": "Koordinat latitud fasiliti penginapan"
         },
         {
             "name": "Longitude",
-            "title_en": "longitude",
-            "title_ms": "longitude",
-            "description_en": "Longitude",
-            "description_ms": "Longitude"
+            "title_en": "Longitude",
+            "title_ms": "Longitud",
+            "description_en": "Longitude coordinate of the facility",
+            "description_ms": "Koordinat longitud fasiliti penginapan"
         },
         {
             "name": "Kapasiti (Jumlah Bilik)",
-            "title_en": "kapasiti bilik",
-            "title_ms": "kapasiti bilik",
-            "description_en": "Jumlah bilik yang terdapat di penginapan",
-            "description_ms": "Jumlah bilik yang terdapat di penginapan"
+            "title_en": "Capacity (Number of Rooms)",
+            "title_ms": "Kapasiti (Jumlah Bilik)",
+            "description_en": "Number of rooms available at the facility",
+            "description_ms": "Jumlah bilik yang terdapat di fasiliti penginapan"
         },
         {
             "name": "Status Mesra Oku",
-            "title_en": "status mesra OKU",
-            "title_ms": "status mesra OKU",
-            "description_en": "Status mesra orang kurang upaya (OKU)",
+            "title_en": "Disabled-Friendly Status",
+            "title_ms": "Status Mesra OKU",
+            "description_en": "Whether the facility is friendly to persons with disabilities (OKU)",
             "description_ms": "Status mesra orang kurang upaya (OKU)"
         }
     ],
-    "translations_en": {},
-    "translations_ms": {},
+    "translations_en": {
+        "Nama Fasiliti": "Facility Name",
+        "Alamat 1": "Address 1",
+        "Alamat 2": "Address 2",
+        "Poskod": "Postcode",
+        "Bandar": "Town",
+        "Daerah": "District",
+        "Taraf": "Rating",
+        "Tahun Mula Operasi": "Year Operations Began",
+        "Jumlah Jarak (Km) Daripada Seremban": "Distance from Seremban (km)",
+        "Tempoh Masa Perjalanan Daripada Seremban": "Travel Time from Seremban",
+        "Jumlah Jarak (Km) Daripada Kuala Lumpur": "Distance from Kuala Lumpur (km)",
+        "Tempoh Masa Perjalanan Daripada Kuala Lumpur": "Travel Time from Kuala Lumpur",
+        "Latitude": "Latitude",
+        "Longitude": "Longitude",
+        "Kapasiti (Jumlah Bilik)": "Capacity (Number of Rooms)",
+        "Status Mesra Oku": "Disabled-Friendly Status"
+    },
+    "translations_ms": {
+        "Nama Fasiliti": "Nama Fasiliti",
+        "Alamat 1": "Alamat 1",
+        "Alamat 2": "Alamat 2",
+        "Poskod": "Poskod",
+        "Bandar": "Bandar",
+        "Daerah": "Daerah",
+        "Taraf": "Taraf",
+        "Tahun Mula Operasi": "Tahun Mula Operasi",
+        "Jumlah Jarak (Km) Daripada Seremban": "Jumlah Jarak (km) dari Seremban",
+        "Tempoh Masa Perjalanan Daripada Seremban": "Tempoh Masa Perjalanan dari Seremban",
+        "Jumlah Jarak (Km) Daripada Kuala Lumpur": "Jumlah Jarak (km) dari Kuala Lumpur",
+        "Tempoh Masa Perjalanan Daripada Kuala Lumpur": "Tempoh Masa Perjalanan dari Kuala Lumpur",
+        "Latitude": "Latitud",
+        "Longitude": "Longitud",
+        "Kapasiti (Jumlah Bilik)": "Kapasiti (Jumlah Bilik)",
+        "Status Mesra Oku": "Status Mesra OKU"
+    },
     "site_category": [
         {
             "site": "datagovmy",
