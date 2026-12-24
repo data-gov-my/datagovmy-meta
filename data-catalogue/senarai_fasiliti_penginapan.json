@@ -200,7 +200,13 @@
             "title_ms": "Jadual",
             "chart_type": "TABLE",
             "config": {
-                "precision": 0,
+                "precision": {
+                    "default": 0,
+                    "columns": {
+                        "Latitude": 4,
+                        "Longitude": 4
+                    }
+                },
                 "filter_columns": [],
                 "freeze_columns": []
             }
