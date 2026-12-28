@@ -5,9 +5,9 @@
     "description_en": "Number of students enrolled in primary, secondary, and post-secondary government schools at national, state, and district level.",
     "description_ms": "Bilangan pelajar yang berdaftar bagi pendidikan rendah, menengah, dan pasca menengah di sekolah kerajaan di peringkat nasional, negeri, dan daerah.",
     "exclude_openapi": false,
-    "manual_trigger": "1",
+    "manual_trigger": "2026-12-29 03:47:53.535582",
     "data_as_of": "2025",
-    "last_updated": "2026-08-03 12:00",
+    "last_updated": "2026-12-29 03:47",
     "next_update": "\u2014",
     "methodology_en": "This dataset is tabulated from individual-level administrative records maintained by the Ministry of Education Malaysia via the Education Management Information System (EMIS).",
     "methodology_ms": "Dataset ini disusun daripada rekod pentadbiran peringkat individu yang dikawalselia oleh Kementerian Pendidikan Malaysia melalui Sistem Pengurusan Maklumat Pendidikan (EMIS).",
@@ -56,8 +56,8 @@
             "name": "date",
             "title_en": "Date",
             "title_ms": "Tarikh",
-            "description_en": "[Date] Date in YYYY-MM-DD format, with MM-DD set to 01-01 as the data is at annual frequency",
-            "description_ms": "[Tarikh] Tarikh dalam format YYYY-MM-DD, dengan MM-DD ditetapkan sebagai 01-01 kerana data pada frekuensi tahunan"
+            "description_en": "[Date] Date in YYYY-MM-DD format, with MM-DD set to 01-01 as the data is at annual frequency; counts are as at 30 June of the reference year (e.g. 2025-01-01 is the number of students enrolled as at 30 June 2025)",
+            "description_ms": "[Tarikh] Tarikh dalam format YYYY-MM-DD, dengan MM-DD ditetapkan sebagai 01-01 kerana data pada frekuensi tahunan; bilangan adalah pada 30 Jun tahun rujukan (cth. 2025-01-01 ialah bilangan murid yang berdaftar pada 30 Jun 2025)"
         },
         {
             "name": "state",
