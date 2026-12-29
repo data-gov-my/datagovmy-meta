@@ -4,8 +4,8 @@
     "link_preview": "https://storage.data.gov.my/water/water_nos_wtp.parquet",
     "title_en": "Number of Water Treatment Plants (WTPs) by State",
     "title_ms": "Bilangan Loji Rawatan Air (LRA) Mengikut Negeri",
-    "description_en": "This dataset contains annual statistical information on the number of water treatment plants (WTPs) by state in Peninsular Malaysia and the Federal Territory of Labuan, based on statistics published in the *Water and Sewerage Fact Book: Peninsular Malaysia & F.T. Labuan* by SPAN.",
-    "description_ms": "Dataset ini mengandungi maklumat statistik tahunan mengenai bilangan loji rawatan air (LRA) mengikut negeri di Semenanjung Malaysia dan Wilayah Persekutuan Labuan berdasarkan statistik yang diterbitkan melalui Water and Sewerage Fact Book Peninsular Malaysia & F.T. Labuan, SPAN.",
+    "description_en": "This dataset contains annual statistical information on the number of water treatment plants (WTPs) by state in Peninsular Malaysia and the Federal Territory of Labuan, based on statistics published in the water and sewerage fact book Peninsular Malaysia & F.T. Labuan by SPAN.",
+    "description_ms": "Dataset ini mengandungi maklumat statistik tahunan mengenai bilangan loji rawatan air (LRA) mengikut negeri di Semenanjung Malaysia dan Wilayah Persekutuan Labuan berdasarkan statistik yang diterbitkan melalui buku fakta air dan pembetungan Semenanjung Malaysia & W.P. Labuan, SPAN.",
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
@@ -31,11 +31,11 @@
     "related_datasets": [],
     "fields": [
         {
-            "name": "date",
+            "name": "Date",
             "title_en": "Date",
             "title_ms": "Tarikh",
-            "description_en": "Date",
-            "description_ms": "Tarikh"
+            "description_en": "The year of the data, in YYYY-MM-DD format, where YYYY-01-01 represents the full year",
+            "description_ms": "Tarikh data, dalam format YYYY-MM-DD, di mana YYYY-01-01 mewakili tahun penuh"
         },
         {
             "name": "State",
