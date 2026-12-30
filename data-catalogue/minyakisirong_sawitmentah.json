@@ -9,7 +9,7 @@
     "title_sort": 1,
     "exclude_openapi": false,
     "manual_trigger": "",
-    "data_as_of": "2026-07-31 23:59",
+    "data_as_of": "2026",
     "frequency": "MONTHLY",
     "geography": [
         "NATIONAL",
@@ -18,7 +18,7 @@
     "demography": [
         "NATIONALITY"
     ],
-    "dataset_begin": "2025",
+    "dataset_begin": "2024",
     "dataset_end": 2026,
     "data_source": [
         "MPOB",
@@ -32,7 +32,7 @@
     "publication_ms": "Statistik Kelapa Sawit Malaysia – Lembaga Minyak Sawit Malaysia (MPOB).",
     "related_datasets": [],
     "last_updated": "2026-12-10",
-    "next_update": "2027-01-10",
+    "next_update": "2027-01-31",
     "fields": [
         {
             "name": "tarikh",
