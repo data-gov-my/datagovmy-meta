@@ -224,6 +224,10 @@
             "full": "Pertubuhan Keselamatan Sosial",
             "abbr": "PERKESO"
         },
+        "petra": {
+            "full": "Kementerian Peralihan Tenaga Dan Transformasi Air",
+            "abbr": "PETRA"
+        },
         "phcorp": {
             "full": "ProtectHealth Corporation",
             "abbr": "PHCorp"
@@ -231,6 +235,10 @@
         "prasarana": {
             "full": "Prasarana Malaysia Berhad",
             "abbr": "Prasarana"
+        },
+        "psuk_n9": {
+            "full": "Pejabat Setiausaha Kerajaan Negeri Sembilan",
+            "abbr": "PSUK N9"
         },
         "sesb": {
             "full": "Sabah Electricity Sdn. Bhd.",
@@ -245,8 +253,8 @@
             "abbr": "SPR"
         },
         "ssm": {
-            "full": "Suruhanjaya Syarikat Malaysia",
-            "abbr": "SSM"
+          "full": "Suruhanjaya Syarikat Malaysia",
+          "abbr": "SSM"
         },
         "st": {
             "full": "Suruhanjaya Tenaga",
@@ -261,12 +269,16 @@
             "abbr": "TNB"
         },
         "unhcr": {
-            "full": "Pesuruhjaya Tinggi Bangsa-Bangsa Bersatu untuk Pelarian",
-            "abbr": "UNHCR"
+          "full": "Pesuruhjaya Tinggi Bangsa-Bangsa Bersatu untuk Pelarian",
+          "abbr": "UNHCR"
         },
-        "mosti": {
-            "full": "Kementerian Sains, Teknologi dan Inovasi",
-            "abbr": "MOSTI"
+      "mosti": {
+          "full": "Kementerian Sains, Teknologi dan Inovasi",
+          "abbr": "MOSTI"
+        },
+         "motac": {
+          "full": "Kementerian Pelancongan, Seni dan Budaya",
+          "abbr": "MOTAC"
         }
     }
 }
