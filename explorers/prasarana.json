@@ -1,20 +1,20 @@
 {
-    "data_last_updated": "2027-01-01 16:01",
-    "data_next_update": "2027-01-02 22:00",
+    "data_last_updated": "2027-01-02 16:01",
+    "data_next_update": "2027-01-03 22:00",
     "sites": [
         "datagovmy"
     ],
-    "manual_trigger": "2027-01-01 16:01:00.170943",
+    "manual_trigger": "2027-01-02 16:01:02.501162",
     "explorer_name": "Prasarana",
     "route": "/dashboard/rapid-explorer,/ms-MY/dashboard/rapid-explorer",
     "tables": {
         "PrasaranaTimeseries": {
-            "data_as_of": "2026-12-31 23:59",
+            "data_as_of": "2027-01-01 23:59",
             "source": "https://storage.data.gov.my/dashboards/prasarana_revalidate.parquet",
             "update": "REBUILD"
         },
         "PrasaranaTimeseriesCallout": {
-            "data_as_of": "2026-12-31 23:59",
+            "data_as_of": "2027-01-01 23:59",
             "source": "https://storage.data.gov.my/dashboards/prasarana_revalidate_callout.parquet",
             "update": "REBUILD"
         }
